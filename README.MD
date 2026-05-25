@@ -1,0 +1,3 @@
+- Input type= submit creates a button that sends data to the b when connected to db
+- Input type = reset restore the form to the default value by learing it.
+- Button type creats a button for and can be styled using css and js events can als be included here 

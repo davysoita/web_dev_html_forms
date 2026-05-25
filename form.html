@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+</head>
+
+<body>
+    <!--form with input type  submit and input type reset-->
+    
+    <h3>Html Form with Form Elements </h3>
+    <p> inputs submit and reset  have been used to submit the data  <br>and reset the form to default respectively </p>
+    <form action="" method="">
+        <label for="fname"> Enter First Name</label> <br>
+        <input type="text" name="fname" id="fname" placeholder="Enter your First Name" required> <br>
+        <label for="lname"> Enter Last Name</label> <br>
+        <input type="text" name="lname" id="lname" placeholder="Enter your Last Name" required> <br>
+        <label for="email"> Enter Email Address</label> <br>
+        <input type="email" name="emailaddress" id="email" placeholder="Enter your Email Address" required>
+        <br><label for="file">Select a Document to Upload</label> <br>
+        <input type="file" id="file" required> <br>
+        <label for="feedback">Provide us with your feedback</label><br>
+        <textarea name="feedback" id="feedback" minlength="1" maxlength="100" required></textarea>
+        <br><input type="submit" value="submit"> <input type="reset" value="reset">
+
+    </form>
+</body>
+
+</html>
